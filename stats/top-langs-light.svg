@@ -5,17 +5,17 @@
 <g transform="translate(25, 80)">
   <text font-family="Segoe UI,sans-serif" font-size="16" fill="#1A1A2E">TypeScript</text>
   <rect x="200" y="-4" width="250" height="18" rx="4" fill="#F0F0F0" stroke="#0891B2" stroke-width="0.5" opacity="0.3"/>
-  <rect x="200" y="-4" width="187.73680430247617" height="18" rx="4" fill="#22D3EE"/>
-  <text x="465" font-family="Segoe UI,sans-serif" font-size="15" fill="#1A1A2E" text-anchor="end">62.6%</text>
+  <rect x="200" y="-4" width="188.04643996869035" height="18" rx="4" fill="#22D3EE"/>
+  <text x="465" font-family="Segoe UI,sans-serif" font-size="15" fill="#1A1A2E" text-anchor="end">62.7%</text>
 </g><g transform="translate(25, 108)">
   <text font-family="Segoe UI,sans-serif" font-size="16" fill="#1A1A2E">HTML</text>
   <rect x="200" y="-4" width="250" height="18" rx="4" fill="#F0F0F0" stroke="#0891B2" stroke-width="0.5" opacity="0.3"/>
-  <rect x="200" y="-4" width="56.549735479930476" height="18" rx="4" fill="#A78BFA"/>
+  <rect x="200" y="-4" width="56.38438361716196" height="18" rx="4" fill="#A78BFA"/>
   <text x="465" font-family="Segoe UI,sans-serif" font-size="15" fill="#1A1A2E" text-anchor="end">18.8%</text>
 </g><g transform="translate(25, 136)">
   <text font-family="Segoe UI,sans-serif" font-size="16" fill="#1A1A2E">JavaScript</text>
   <rect x="200" y="-4" width="250" height="18" rx="4" fill="#F0F0F0" stroke="#0891B2" stroke-width="0.5" opacity="0.3"/>
-  <rect x="200" y="-4" width="18.480071529309857" height="18" rx="4" fill="#10B981"/>
+  <rect x="200" y="-4" width="18.51502941635704" height="18" rx="4" fill="#10B981"/>
   <text x="465" font-family="Segoe UI,sans-serif" font-size="15" fill="#1A1A2E" text-anchor="end">6.2%</text>
 </g><g transform="translate(25, 164)">
   <text font-family="Segoe UI,sans-serif" font-size="16" fill="#1A1A2E">CSS</text>
@@ -41,7 +41,7 @@
   <text font-family="Segoe UI,sans-serif" font-size="16" fill="#1A1A2E">Dart</text>
   <rect x="200" y="-4" width="250" height="18" rx="4" fill="#F0F0F0" stroke="#0891B2" stroke-width="0.5" opacity="0.3"/>
   <rect x="200" y="-4" width="15" height="18" rx="4" fill="#14B8A6"/>
-  <text x="465" font-family="Segoe UI,sans-serif" font-size="15" fill="#1A1A2E" text-anchor="end">0.5%</text>
+  <text x="465" font-family="Segoe UI,sans-serif" font-size="15" fill="#1A1A2E" text-anchor="end">0.4%</text>
 </g><g transform="translate(25, 304)">
   <text font-family="Segoe UI,sans-serif" font-size="16" fill="#1A1A2E">Shell</text>
   <rect x="200" y="-4" width="250" height="18" rx="4" fill="#F0F0F0" stroke="#0891B2" stroke-width="0.5" opacity="0.3"/>
